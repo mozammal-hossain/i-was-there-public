@@ -1,0 +1,107 @@
+# Miscellaneous
+*.class
+*.log
+/screens/
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+Thumbs.db
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# AI / LLM tooling
+.cursor/
+.llm/
+.agents/
+skills-lock.json
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/lib/generated_plugin_registrant.dart
+
+# Symbolication and obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android (matches android/.gitignore; root list for clarity)
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/local.properties
+/android/.gradle/
+/android/captures/
+/android/gradlew
+/android/gradlew.bat
+/android/key.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/gradle-wrapper.jar
+**/.cxx/
+*.jks
+*.keystore
+
+# iOS / macOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/ServiceDefinitions.json
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.*
+
+# Web
+/web/.dart_tool/
+
+# Windows
+**/windows/flutter/ephemeral/
+
+# Linux
+**/linux/flutter/ephemeral/
+
+# Environment & secrets (Google Sign-In, API keys, etc.)
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/GoogleService-Info.plist
+*.credentials
+secrets/
+
+# FVM
+.fvm/
+.fvmrc
+
+# Generated (build_runner, injectable, drift) — optional: commit or ignore
+# Uncomment to ignore generated files (then run build_runner after clone)
+# lib/**/*.g.dart
+# lib/**/*.freezed.dart
+# lib/**/*.config.dart
+
+# Test / tooling
+.test_coverage.dart
+coverage/
+*.lcov

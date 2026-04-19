@@ -1,0 +1,211 @@
+{
+  "@@locale": "en",
+  "back": "Back",
+  "calendarSync": "Calendar Sync",
+  "syncWithGoogleCalendar": "Sync with Google Calendar",
+  "automaticAttendanceLogging": "Automatic attendance logging",
+  "oneWaySyncNote": "One-way sync: We only add events to your calendar. We never read or delete your existing data.",
+  "language": "Language",
+  "languageEnglish": "English",
+  "languageBangla": "বাংলা",
+  "places": "Places",
+  "calendar": "Calendar",
+  "settings": "Settings",
+  "connectedAccount": "CONNECTED ACCOUNT",
+  "changeAccountComingSoon": "Change account – coming soon",
+  "change": "Change",
+  "lastSyncedAt": "Last synced {timeAgo}",
+  "@lastSyncedAt": {
+    "description": "Shown when the user last synced with Google Calendar. The timeAgo argument is a pre-formatted relative time (e.g. 12m ago).",
+    "placeholders": {
+      "timeAgo": {
+        "type": "String"
+      }
+    }
+  },
+  "neverSynced": "Never synced",
+  "@neverSynced": {
+    "description": "Shown when the user has never synced with Google Calendar."
+  },
+  "connected": "CONNECTED",
+  "syncDetails": "SYNC DETAILS",
+  "automatedEvents": "Automated Events",
+  "visitsLoggedAs": "Visits are logged as ",
+  "@visitsLoggedAs": {
+    "description": "Intro text before the event format and calendar name in sync details."
+  },
+  "presentAtLocation": "Present at [Location]",
+  "inPrimaryCalendar": " in your primary calendar.",
+  "syncNow": "Sync Now",
+  "syncing": "Syncing…",
+  "footerPrivacy": "Your privacy is our priority. We only use calendar access to help you track your fitness consistency.",
+  "appTitle": "I Was There",
+  "@appTitle": {
+    "description": "Application name shown in the task switcher and system UI."
+  },
+  "whyIWasThere": "Why I Was There",
+  "whySubtitle": "Add your important places, open the app when you arrive, and confirm check-in. Focus on your fitness goals while we keep a simple attendance log.",
+  "continueButton": "Continue",
+  "maybeLater": "Maybe Later",
+  "googleCalendarSync": "Google Calendar Sync",
+  "googleCalendarSyncSubtitle": "See all your activity and gym sessions in one place.",
+  "stepNumber": "STEP {number}",
+  "@stepNumber": {
+    "description": "Step number label in the onboarding flow.",
+    "placeholders": {"number": {"type": "int"}}
+  },
+  "howAddPlaces": "Add your places on the map",
+  "howLocationPermission": "Allow location while using the app to add places and verify check-in",
+  "howMarksPresence": "Tap a place and confirm when you are there to log today’s visit",
+  "howSyncCalendar": "Optionally sync with Google Calendar",
+  "howViewHistory": "View and adjust your history in the Calendar tab",
+  "enableAllowAllTheTime": "Enable 'Allow all the time'",
+  "backgroundLocationBody": "Optional premium background checks may be offered later. For now, confirm your visit from the app when you are at each place.",
+  "locationPermission": "Location Permission",
+  "allowAllTheTime": "Allow all the time",
+  "howToEnable": "How to enable:",
+  "tapOpenSettings": "Tap 'Open app settings' below",
+  "goToPermissionsLocation": "Go to Permissions > Location",
+  "selectAllowAllTheTime": "Select 'Allow all the time'",
+  "openingSystemSettings": "Opening system settings…",
+  "openSettings": "Open Settings",
+  "allowLocationAccess": "Allow location access",
+  "@allowLocationAccess": {
+    "description": "Primary button to trigger the system location permission dialog."
+  },
+  "openAppSettings": "Open app settings",
+  "@openAppSettings": {
+    "description": "Secondary action to open the app’s page in system settings when permission cannot be requested in-app."
+  },
+  "tapAllowLocationAccessBelow": "Tap 'Allow location access' below",
+  "@tapAllowLocationAccessBelow": {
+    "description": "Step 1 when requesting background location via the system dialog."
+  },
+  "inDialogChooseAllowAllTheTime": "In the system dialog, choose Allow all the time",
+  "@inDialogChooseAllowAllTheTime": {
+    "description": "Step 2 for background location when using the in-app permission flow."
+  },
+  "noPlacesYet": "No places yet",
+  "addPlaceToStart": "Add a place to start tracking your weekly attendance.",
+  "addYourFirstPlace": "Add your first place",
+  "map": "Map",
+  "history": "History",
+  "weeklyAttendance": "Weekly Attendance",
+  "overrideLabel": "Override",
+  "trackedStudios": "TRACKED STUDIOS",
+  "addLocation": "Add Location",
+  "pleaseEnterPlaceName": "Please enter a place name",
+  "locationSet": "Location set.",
+  "couldNotGetLocation": "Could not get location: {error}",
+  "@couldNotGetLocation": {"placeholders": {"error": {"type": "String"}}},
+  "couldNotSave": "Could not save: {error}",
+  "@couldNotSave": {"placeholders": {"error": {"type": "String"}}},
+  "trackedPlace": "Tracked Place",
+  "cancel": "Cancel",
+  "name": "NAME",
+  "address": "ADDRESS",
+  "enterPlaceName": "Enter place name",
+  "searchAddress": "Search address...",
+  "searchAddressTooltip": "Search address",
+  "useMyCurrentLocation": "Use my current location",
+  "geoFenceDescription": "A 20m geofence ensures accurate attendance tracking while maintaining privacy and battery efficiency.",
+  "saveChanges": "Save Changes",
+  "updatesSyncWithGoogleCalendar": "Updates sync with Google Calendar",
+  "allPlaces": "All Places",
+  "presenceHistory": "Presence History",
+  "syncComingSoon": "Sync – coming soon",
+  "dayDetails": "DAY DETAILS",
+  "tapDayToSeeSessions": "Tap a day on the calendar to see sessions",
+  "dayDetailsTitle": "DAY DETAILS • {month} {day}",
+  "@dayDetailsTitle": {
+    "description": "Day details section title with month name and day number.",
+    "placeholders": {"month": {"type": "String"}, "day": {"type": "int"}}
+  },
+  "present": "PRESENT",
+  "noSessions": "NO SESSIONS",
+  "noRecordedSessionsForDay": "No recorded sessions for this day",
+  "unknownPlace": "Unknown place",
+  "recorded": "Recorded",
+  "sun": "Sun",
+  "mon": "Mon",
+  "tue": "Tue",
+  "wed": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "sat": "Sat",
+  "noPlacesToShow": "No places to show",
+  "addTrackedPlacesFromDashboard": "Add tracked places from the dashboard to see them on the map.",
+  "manualPresenceOverride": "Manual Presence Override",
+  "changeDate": "Change date",
+  "syncsWithGoogleCalendar": "SYNCS WITH GOOGLE CALENDAR",
+  "applyChanges": "Apply Changes",
+  "updateRequired": "Update required",
+  "forceUpdateMessage": "A new version of I Was There is required. Please update to continue.",
+  "update": "Update",
+  "manualPresenceUpdated": "Manual presence updated",
+  "notSignedIn": "Not signed in",
+  "@notSignedIn": {
+    "description": "Shown in settings when no Google account is connected for calendar sync."
+  },
+  "onboarding": "Onboarding",
+  "howItWorks": "How it Works",
+  "getStarted": "Get Started",
+  "illDoThisLater": "I'll do this later",
+  "backgroundLocationFooterPrivacy": "Your data is only used for calendar synchronization and is fully encrypted. We never share your location with third parties.",
+  "greetingTitle": "Welcome!",
+  "@greetingTitle": {
+    "description": "Title for the arrival greeting dialog when the user is at a saved place."
+  },
+  "greetingMessage": "You are at {placeName}!",
+  "@greetingMessage": {
+    "description": "Body text for the arrival greeting; placeName is the place name.",
+    "placeholders": {
+      "placeName": {
+        "type": "String"
+      }
+    }
+  },
+  "dashboardPast7Days": "PAST 7 DAYS",
+  "@dashboardPast7Days": {
+    "description": "Section label for the last week of presence on the dashboard place card."
+  },
+  "dashboardWeeklyPresencePercent": "{percent}% Presence",
+  "@dashboardWeeklyPresencePercent": {
+    "description": "Rounded percent of days present in the last week on the dashboard place card.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "ok": "OK",
+  "paymentTitle": "I Was There",
+  "paymentProMembership": "PRO MEMBERSHIP",
+  "paymentHeadline": "Go Pro for Automation",
+  "paymentSubtitle": "Enable automated tracking and calendar sync.",
+  "paymentMonthlyPrice": "৳10 / month",
+  "paymentTrialText": "First 7 days free trial",
+  "paymentFeatureUnlimitedPlaces": "Unlimited places",
+  "paymentFeatureBackgroundAutomation": "Background automation",
+  "paymentFeatureCalendarSync": "Google Calendar sync",
+  "paymentContinueButton": "Continue to Payment",
+  "paymentSecureGateway": "Secure payment with bKash or Nagad",
+  "paymentSecurePayment": "SECURE PAYMENT",
+  "paymentCancelAnytime": "CANCEL ANYTIME",
+  "paymentTermsFootnote": "By continuing, you agree to our Terms of Service. Payment is processed through secure local gateway partners.",
+  "checkInTitle": "Check in",
+  "@checkInTitle": {
+    "description": "App bar title for the per-place check-in screen."
+  },
+  "checkInBody": "When you are at this place, tap the button below. We use your location only while the app is open to confirm you are within about 20 meters.",
+  "checkInConfirmButton": "Record presence",
+  "checkInEditPlace": "Edit place",
+  "checkInTooFar": "You do not appear to be close enough to this place. Move within about 20 meters and try again.",
+  "checkInPlaceNotFound": "This place could not be found.",
+  "checkInLocationError": "Could not verify location: {message}",
+  "@checkInLocationError": {
+    "description": "Shown when GPS or permission fails during check-in.",
+    "placeholders": {"message": {"type": "String"}}
+  },
+  "checkInSuccessSnackbar": "Presence recorded for today."
+}
